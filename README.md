@@ -26,9 +26,11 @@ LegionOnto 本体工程的四个 DeepSeek Harness 组合包（bundle）。每个
 
 ## 前置条件
 
-- 同事机器上 `pnpm` 需要在 `PATH` 里（插件安装由 Host 调用 pnpm 完成）。
-- 仓库需对同事可读：公开仓库最省事；私有仓库则对方还要配好 Git 凭据。
+- **Desktop 版**：应用自带包管理器，一般无需另装 pnpm。
+- **CLI / npm 安装的 Web 版**：需要 `pnpm` 在 `PATH` 中，或在插件配置里指定 `pnpmCommand`。
+- 仓库是公开的，同事无需任何 GitHub 账号或凭据即可拉取；私有仓库则每人还要配好 Git 凭据。
 - 包内没有 `engines.dsh` 声明，因此不会被 DSH 版本兼容检查拦下；跨 DSH 大版本使用时自行验证。
+- 若公司网络访问 GitHub 不稳，把安装源换成可用代理，或先 `git clone` 到本地再用本地目录安装。
 
 ## 安装后状态
 
