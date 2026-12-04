@@ -44,7 +44,7 @@ LegionOnto 本体工程的四个 DeepSeek Harness 组合包（bundle）。每个
 ## 发布新版本
 
 ```sh
-git tag v2.0.2 && git push origin v2.0.1
+git tag v2.0.2 && git push origin v2.0.2
 ```
 
 然后把上面的 `#v2.0.1` 换成新 tag 发给同事。DSH 插件页对 Git 安装的包不提供“版本”区块，升级方式就是换 spec 重装（或卸载后重装）。
