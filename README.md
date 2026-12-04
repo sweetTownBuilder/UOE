@@ -37,7 +37,13 @@ LegionOnto 本体工程的 DeepSeek Harness 组合包（bundle）集合。四个
 | 仓库访问 | 公开仓库，无需账号或凭据；私有化部署时需配置 Git 凭据 |
 | DSH 版本 | 未声明 `engines.dsh`，不设版本门槛，跨大版本使用前需自行验证 |
 
-网络受限环境下若拉取失败，可通过代理访问 GitHub，或先克隆仓库并以本地目录安装。
+网络受限环境下，`git ls-remote` 可能卡住或报 `UND_ERR_CONNECT_TIMEOUT`、`Failure when receiving data from the peer`。此时可让 git 仅对本组织改用 SSH 传输，安装地址与仓库记录的 URL 不变：
+
+```sh
+git config --global url."git@github.com:sweetTownBuilder/".insteadOf "https://github.com/sweetTownBuilder/"
+```
+
+前提是本机已配置可访问该仓库的 SSH 密钥。另一种方式是先克隆仓库，再以本地目录安装。
 
 ## 运行数据
 
