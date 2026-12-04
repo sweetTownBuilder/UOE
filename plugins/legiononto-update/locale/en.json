@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ontology upgrade",
+    "description": "Incrementally upgrades an existing ontology with self-evolution: gap discovery, change proposals, impact simulation, and controlled rollout with snapshots, versions, and rollback."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ontology modeling",
+    "description": "Profiles data shape first (value density, noise, length, context), then generates entities, metrics, and per-type extraction plans for human approval."
+  }
+}

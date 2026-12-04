@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ontology extraction",
+    "description": "Inherits the dataset and samples already submitted in modeling (no re-upload), validates per-data-feature coverage, designs the extraction method, runs a trial, and presents a result card for the user to decide whether to run the full dataset."
+  }
+}

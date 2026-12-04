@@ -1,0 +1,4 @@
+- insert:
+    - id: legiononto-analysis
+      name: '@local/legiononto-analysis'
+      config: {}
