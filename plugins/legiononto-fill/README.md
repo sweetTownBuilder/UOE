@@ -1,4 +1,4 @@
-# @local/legiononto-fill
+# @uoe/legiononto-fill
 
 本体抽取插件（v0.6）：**直接继承建模阶段已经提交的数据集与样本**，按 `data_feature` 校验覆盖，设计按 feature 的抽取方法，执行试抽，输出结果卡让用户判断是否跑全量。
 

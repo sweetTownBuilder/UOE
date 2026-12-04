@@ -1,4 +1,4 @@
-# @local/legiononto-analysis
+# @uoe/legiononto-analysis
 
 本体需求分析插件（v0.4）：在建模之前，通过对话产出能力问题（CQ）与范围边界。
 

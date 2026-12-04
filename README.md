@@ -21,12 +21,12 @@ LegionOnto 本体工程的四个 DeepSeek Harness 组合包（bundle）。每个
 
 | 插件 | 粘贴这一行 |
 |---|---|
-| 本体需求分析 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.0&path:/plugins/legiononto-analysis` |
-| 本体建模 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.0&path:/plugins/legiononto-modeling` |
-| 本体抽取 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.0&path:/plugins/legiononto-fill` |
-| 本体升级 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.0&path:/plugins/legiononto-update` |
+| 本体需求分析 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.1&path:/plugins/legiononto-analysis` |
+| 本体建模 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.1&path:/plugins/legiononto-modeling` |
+| 本体抽取 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.1&path:/plugins/legiononto-fill` |
+| 本体升级 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.1&path:/plugins/legiononto-update` |
 
-`#v2.0.0` 固定到这个版本，仓库后续改动不会影响已安装的人；要升级就换新的 tag 重新粘贴。
+`#v2.0.1` 固定到这个版本，仓库后续改动不会影响已安装的人；要升级就换新的 tag 重新粘贴。
 
 ## 前置条件
 
@@ -44,7 +44,7 @@ LegionOnto 本体工程的四个 DeepSeek Harness 组合包（bundle）。每个
 ## 发布新版本
 
 ```sh
-git tag v2.0.1 && git push origin v2.0.1
+git tag v2.0.2 && git push origin v2.0.1
 ```
 
-然后把上面的 `#v2.0.0` 换成新 tag 发给同事。DSH 插件页对 Git 安装的包不提供“版本”区块，升级方式就是换 spec 重装（或卸载后重装）。
+然后把上面的 `#v2.0.1` 换成新 tag 发给同事。DSH 插件页对 Git 安装的包不提供“版本”区块，升级方式就是换 spec 重装（或卸载后重装）。

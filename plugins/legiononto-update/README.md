@@ -1,4 +1,4 @@
-# @local/legiononto-update
+# @uoe/legiononto-update
 
 本体升级插件（v0.3）：对已定稿本体做**人工增量升级**与**自进化**，不重跑建模。
 
