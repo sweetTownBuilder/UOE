@@ -1,5 +1,5 @@
 {
-  "name": "@local/legiononto-fill",
+  "name": "@uoe/legiononto-fill",
   "version": "0.6.0",
   "description": "本体抽取：继承建模样本，校验覆盖，设计方法并试抽，输出结果卡决定是否跑全量并固化为增量任务。",
   "private": true,

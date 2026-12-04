@@ -1,5 +1,5 @@
 {
-  "name": "@local/legiononto-update",
+  "name": "@uoe/legiononto-update",
   "version": "0.3.0",
   "description": "对已定稿本体做增量升级与自进化：缺口发现、变更建议、影响评估、受控演进，带版本与回滚。",
   "private": true,

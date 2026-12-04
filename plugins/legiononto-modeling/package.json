@@ -1,5 +1,5 @@
 {
-  "name": "@local/legiononto-modeling",
+  "name": "@uoe/legiononto-modeling",
   "version": "0.11.0",
   "description": "引导式本体建模：先要真实样本，再做数据形态分析、对象/关系/指标与抽取方案，按四类整批走查定稿。",
   "private": true,

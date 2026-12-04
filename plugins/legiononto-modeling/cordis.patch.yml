@@ -1,4 +1,4 @@
 - insert:
     - id: legiononto-modeling
-      name: '@local/legiononto-modeling'
+      name: '@uoe/legiononto-modeling'
       config: {}

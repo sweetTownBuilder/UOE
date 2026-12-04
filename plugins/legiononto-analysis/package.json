@@ -1,5 +1,5 @@
 {
-  "name": "@local/legiononto-analysis",
+  "name": "@uoe/legiononto-analysis",
   "version": "0.4.0",
   "description": "建模前的需求澄清：批量产出能力问题（CQ）、范围边界与歧义清单，写入共享本体 pack。",
   "private": true,

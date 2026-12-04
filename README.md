@@ -9,6 +9,10 @@ LegionOnto 本体工程的四个 DeepSeek Harness 组合包（bundle）。每个
 | `plugins/legiononto-fill` | 本体抽取 | 继承建模样本，校验覆盖、设计方法、试抽，出结果卡决定是否跑全量 |
 | `plugins/legiononto-update` | 本体升级 | 增量升级与自进化：信号、建议、影响评估、受控提交与回滚 |
 
+这四个子目录同时也是独立的 npm 包：`@uoe/legiononto-analysis`、`@uoe/legiononto-modeling`、`@uoe/legiononto-fill`、`@uoe/legiononto-update`。插件页、设置页和日志里显示的就是这几个包名；卡片标题取 `locale/<语言>.json` 的 `meta.title`。
+
+> 标签 `v1.0.0` 用的是旧名 `@local/*`，已废弃。从 `v2.0.0` 起统一为 `@uoe/*`，两者同时安装会因为行 id 相同而冲突，装新的之前先卸载旧的。
+
 ## 安装（同事操作）
 
 1. 打开 DeepSeek Harness 侧栏 **插件** → **添加插件**。
@@ -17,12 +21,12 @@ LegionOnto 本体工程的四个 DeepSeek Harness 组合包（bundle）。每个
 
 | 插件 | 粘贴这一行 |
 |---|---|
-| 本体需求分析 | `git+https://github.com/sweetTownBuilder/UOE.git#v1.0.0&path:/plugins/legiononto-analysis` |
-| 本体建模 | `git+https://github.com/sweetTownBuilder/UOE.git#v1.0.0&path:/plugins/legiononto-modeling` |
-| 本体抽取 | `git+https://github.com/sweetTownBuilder/UOE.git#v1.0.0&path:/plugins/legiononto-fill` |
-| 本体升级 | `git+https://github.com/sweetTownBuilder/UOE.git#v1.0.0&path:/plugins/legiononto-update` |
+| 本体需求分析 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.0&path:/plugins/legiononto-analysis` |
+| 本体建模 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.0&path:/plugins/legiononto-modeling` |
+| 本体抽取 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.0&path:/plugins/legiononto-fill` |
+| 本体升级 | `git+https://github.com/sweetTownBuilder/UOE.git#v2.0.0&path:/plugins/legiononto-update` |
 
-`#v1.0.0` 固定到这个版本，仓库后续改动不会影响已安装的人；要升级就换新的 tag 重新粘贴。
+`#v2.0.0` 固定到这个版本，仓库后续改动不会影响已安装的人；要升级就换新的 tag 重新粘贴。
 
 ## 前置条件
 
@@ -40,7 +44,7 @@ LegionOnto 本体工程的四个 DeepSeek Harness 组合包（bundle）。每个
 ## 发布新版本
 
 ```sh
-git tag v1.0.1 && git push origin v1.0.1
+git tag v2.0.1 && git push origin v2.0.1
 ```
 
-然后把上面的 `#v1.0.0` 换成新 tag 发给同事。DSH 插件页对 Git 安装的包不提供“版本”区块，升级方式就是换 spec 重装（或卸载后重装）。
+然后把上面的 `#v2.0.0` 换成新 tag 发给同事。DSH 插件页对 Git 安装的包不提供“版本”区块，升级方式就是换 spec 重装（或卸载后重装）。
